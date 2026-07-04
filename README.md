@@ -22,8 +22,3 @@ Android აპლიკაცია სპორტდარბაზის ვ�
  დაჯავშნეთ ვარჯიში, რომლამდეც 1 საათზე ნაკლებია, და ნოტიფიკაცია ~15 წამში მოვა
 
 
-git init
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/dgegia16/gymBooking-app.git
-git push -u origin main
